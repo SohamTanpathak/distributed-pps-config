@@ -1,0 +1,9 @@
+server:
+  port: 9010
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pps-merchant-db
+
+jwt:
+  secret-key: dont-use-in-prod-dfvbkdfhvbervnpwrvijwpeinvqjncoun43rsjdcnw4iofnjnq3p99opikjsds2x
